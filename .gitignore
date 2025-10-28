@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env/Secrets
+.env
+
+# Cache & models
+.cache/
+cache/
+**/models/
+**/checkpoints/
+
+# Build/output
+dist/
+build/
+
+# Node (if any UI added later)
+node_modules/
+
+# Docker
+*.tar
+
+
